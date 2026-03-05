@@ -1,0 +1,28 @@
+Noms des membres de l'équipe:
+Numéros de dossier (NI):
+
+Correction
+==========
+
+/50 Méthodes de la classe Grille
+
+/10 Bon déroulement du jeu en mode «intéractif»
+
+/15 Méthode PartiePuissanceQuatre.charger()
+
+/10 Performance du joueur "Robot"
+
+/10 Respect de la modélisation orientée objet demandée
+
+/ 5 Qualité du code (noms de variables, style, commentaires, documentation)
+
+
+Pénalités
+---------
+
+
+Commentaires du correcteur
+--------------------------
+
+
+Total : /100
